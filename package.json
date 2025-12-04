@@ -1,0 +1,28 @@
+{
+  "name": "projectoexpres",
+  "version": "1.0.0",
+  "description": "Projecto de express",
+  "keywords": [],
+  "homepage": "https://github.com/ElCesaqr00/CursoExpress#readme",
+  "bugs": {
+    "url": "https://github.com/ElCesaqr00/CursoExpress/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ElCesaqr00/CursoExpress.git"
+  },
+  "license": "MIT",
+  "author": "Cesar Montes",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "dev": "node --watch app.js",
+    "start": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {}
+}
